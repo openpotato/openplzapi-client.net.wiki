@@ -4,7 +4,7 @@ This .NET library provides easy access to the OpenPLZ API.
 
 ## Installation
 
-The **OpenPLZ .NET Client** is available on [NuGet](https://www.nuget.org/packages/OpenPlzApi.Client) and can be installed via .NET CLI:
+The **OpenPLZ API .NET Client** is available on [NuGet](https://www.nuget.org/packages/OpenPlzApi.Client) and can be installed via .NET CLI:
 
 ```
 dotnet add package OpenPlzApi.Client
